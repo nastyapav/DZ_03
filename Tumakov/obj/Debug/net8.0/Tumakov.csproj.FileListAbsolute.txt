@@ -1,0 +1,15 @@
+C:\Users\Анастасия\source\repos\Tumakov\bin\Debug\net8.0\Tumakov.exe
+C:\Users\Анастасия\source\repos\Tumakov\bin\Debug\net8.0\Tumakov.deps.json
+C:\Users\Анастасия\source\repos\Tumakov\bin\Debug\net8.0\Tumakov.runtimeconfig.json
+C:\Users\Анастасия\source\repos\Tumakov\bin\Debug\net8.0\Tumakov.dll
+C:\Users\Анастасия\source\repos\Tumakov\bin\Debug\net8.0\Tumakov.pdb
+C:\Users\Анастасия\source\repos\Tumakov\obj\Debug\net8.0\Tumakov.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Анастасия\source\repos\Tumakov\obj\Debug\net8.0\Tumakov.AssemblyInfoInputs.cache
+C:\Users\Анастасия\source\repos\Tumakov\obj\Debug\net8.0\Tumakov.AssemblyInfo.cs
+C:\Users\Анастасия\source\repos\Tumakov\obj\Debug\net8.0\Tumakov.csproj.CoreCompileInputs.cache
+C:\Users\Анастасия\source\repos\Tumakov\obj\Debug\net8.0\Tumakov.sourcelink.json
+C:\Users\Анастасия\source\repos\Tumakov\obj\Debug\net8.0\Tumakov.dll
+C:\Users\Анастасия\source\repos\Tumakov\obj\Debug\net8.0\refint\Tumakov.dll
+C:\Users\Анастасия\source\repos\Tumakov\obj\Debug\net8.0\Tumakov.pdb
+C:\Users\Анастасия\source\repos\Tumakov\obj\Debug\net8.0\Tumakov.genruntimeconfig.cache
+C:\Users\Анастасия\source\repos\Tumakov\obj\Debug\net8.0\ref\Tumakov.dll

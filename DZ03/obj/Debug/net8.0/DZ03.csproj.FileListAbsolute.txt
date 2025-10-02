@@ -1,0 +1,15 @@
+C:\Users\Анастасия\source\repos\DZ03\bin\Debug\net8.0\DZ03.exe
+C:\Users\Анастасия\source\repos\DZ03\bin\Debug\net8.0\DZ03.deps.json
+C:\Users\Анастасия\source\repos\DZ03\bin\Debug\net8.0\DZ03.runtimeconfig.json
+C:\Users\Анастасия\source\repos\DZ03\bin\Debug\net8.0\DZ03.dll
+C:\Users\Анастасия\source\repos\DZ03\bin\Debug\net8.0\DZ03.pdb
+C:\Users\Анастасия\source\repos\DZ03\obj\Debug\net8.0\DZ03.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Анастасия\source\repos\DZ03\obj\Debug\net8.0\DZ03.AssemblyInfoInputs.cache
+C:\Users\Анастасия\source\repos\DZ03\obj\Debug\net8.0\DZ03.AssemblyInfo.cs
+C:\Users\Анастасия\source\repos\DZ03\obj\Debug\net8.0\DZ03.csproj.CoreCompileInputs.cache
+C:\Users\Анастасия\source\repos\DZ03\obj\Debug\net8.0\DZ03.sourcelink.json
+C:\Users\Анастасия\source\repos\DZ03\obj\Debug\net8.0\DZ03.dll
+C:\Users\Анастасия\source\repos\DZ03\obj\Debug\net8.0\refint\DZ03.dll
+C:\Users\Анастасия\source\repos\DZ03\obj\Debug\net8.0\DZ03.pdb
+C:\Users\Анастасия\source\repos\DZ03\obj\Debug\net8.0\DZ03.genruntimeconfig.cache
+C:\Users\Анастасия\source\repos\DZ03\obj\Debug\net8.0\ref\DZ03.dll
